@@ -403,6 +403,8 @@ If you find this project useful for learning about machine learning, healthcare 
 **Built with ❤️ using Python, Machine Learning, and Web Technologies.**
 
 **Author:** Devansh Patel
+
 **License** This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 Copyright (c) 2026 Devansh Patel
+
 **Project:** AI Heart Disease Prediction System
